@@ -1,5 +1,4 @@
-Artifact Template
-Copy everything inside the gray box below, paste it under Artifacts on the correct knowledge-area page, and replace every item in [square brackets].
+
 
 ### [Artifact Title]
 
