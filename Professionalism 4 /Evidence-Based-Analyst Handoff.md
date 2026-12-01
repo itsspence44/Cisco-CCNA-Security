@@ -1,7 +1,5 @@
 
 
-
-
 ### [ Evidence-Based Analyst Handoff]
 
 **Course:**
