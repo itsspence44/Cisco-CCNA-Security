@@ -79,6 +79,16 @@ What I would do is first receive a report or warning about unusual network activ
 I will use my personal GitHub repository to store my public cybersecurity work. My private working notes will be stored in a private location. I will only publish information that has been sanitized and does not contain private information, passwords, or personal data.
 
 
+| Evidence Type | Source | What I Will Look At | Question It Answers | Limitation | Evidence Status |
+|---|---|---|---|---|---|
+| Network logs | Splunk | IP addresses and timestamps | Is there unusual activity? | May not show everything. | Not collected yet |
+| IP addresses | Network logs | Source and destination addresses | Where is traffic coming from? | Does not prove an attack. | Not collected yet |
+| Login records | Computer logs | Login times and failed attempts | Are there unusual logins? | May not identify the actual user. | Not collected yet |
+| Network traffic | Wireshark | Connections and protocols | Is there unusual communication? | Encrypted traffic may hide information. | Not collected yet |
+
+
+
+
 **Status Check:**
 
 Every conclusion I make has evidence to support it. All timestamps include the correct date and time zone. The network logs and IP addresses are recorded correctly. Another person can follow my investigation steps and understand what I did. Any information provided by AI has been checked for accuracy before being used.
