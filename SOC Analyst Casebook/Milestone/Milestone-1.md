@@ -1,7 +1,4 @@
-Spencer Ashby 
-11/19/26
-Gina  
-CCNA security 
+
 
 
 **Scope:**
