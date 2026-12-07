@@ -1,51 +1,67 @@
 
 
-### [Artifact Title]
+**Course:**  
+Cisco CCNA Security
 
-**Course:**
-Cisco CCNA Security 
+**Semester:**  
+Autumn 2026
 
-**Semester:** 
+**Knowledge Area:**  
+Cisco
 
-[ Autumn 2026]  
-
-**Knowledge Area:**
-
-Cisco 
-
-**Crosscutting Concepts:** 
-
-[ Confidentiality, Integrity, Availability, Risk, Adversarial Thinking, Systems Thinking, Responsible AI]  
+**Crosscutting Concepts:**  
+Confidentiality, Integrity, Availability, Risk, Adversarial Thinking, Systems Thinking, Responsible AI
 
 **Skills Demonstrated:**
+- Identifying different types of cybersecurity risks.
+- Understanding different threat sources.
+- Explaining quantitative risk analysis.
+- Understanding risk management strategies.
+- Identifying ways organizations can reduce security risks.
+- Understanding the risk management process.
 
-[List the major skills]
+#  Overview
 
-#### Overview
+This artifact covers different types of cybersecurity risks, threat sources, and ways organizations manage security risks. Understanding these topics is important because organizations need to know what threats could affect their systems and how to protect their information.
 
-[1–2 sentences: what this artifact is and why it matters.]
+#  What I Did
 
-#### What I Did
+I reviewed my Week 7 course notes about risk management and threat analysis. I learned about high risk, lower risk, and acceptable risk. I also reviewed the four threat source types: adversarial, accidental, structural, and environmental.
 
-[Explain the task and the steps you took.]
+I studied quantitative risk analysis and learned how organizations use asset value, exposure factor, annualized rate of occurrence, and annualized loss expectancy to estimate possible losses.
 
-#### Evidence
+I also reviewed four ways to manage risk: avoidance, mitigation, transfer, and acceptance. Finally, I learned the four main steps in the risk management process: framing risks, assessing risks, responding to risks, and monitoring risks.
 
-[Sanitized screenshots, diagrams, or excerpts. Upload images to the images folder, then add them like this:]
-![Description of the image](/images/your-image-name.png)
+# Evidence
 
-#### AI Use & Verification
+The evidence for this artifact includes my Week 7 risk management notes covering:
 
-[Only if you used AI. What did the AI help with? How did you verify its output, and against which source? What did you correct? If no AI was used, write "No AI was used."]
+- Risk types.
+- Threat source types.
+- Quantitative risk analysis.
+- Risk management strategies.
+- The risk management process.
 
-#### What I Learned
+<!-- Add screenshots of your Week 7 notes or course material here. -->
+ 
+ 
+**AI Use & Verification**
+AI was used to help organize my notes, explain some cybersecurity terms in simpler wording.
 
-[The cybersecurity knowledge you gained.]
 
-#### Cybersecurity Connection
+# What I Learned
 
-[How this connects to attacker methods, defenses, or security principles.]
+I learned that risk management is an important part of cybersecurity because organizations need to understand the threats that could affect their systems. I also learned that there are different types of threats and different ways to manage them.
 
-#### Professional Connection
-[How this work is used on the job, and which roles use it.]
+One important thing I learned is that risk cannot always be completely removed. Organizations can still use security controls to lower the chances of an incident and reduce the damage it could cause.
+
+I also learned how quantitative risk analysis helps organizations estimate possible financial losses and make better decisions about security spending.
+
+# Cybersecurity Connection
+
+Risk management connects to cybersecurity because organizations need to identify threats before they cause damage. For example, an attacker could try to access private information, while a hardware failure could affect the availability of important systems.
+
+Using security controls such as firewalls, antivirus software, access controls, and network monitoring can help reduce these risks.
+
+Understanding risk also helps security teams decide which threats need the most attention and what actions should be taken to protect confidentiality, integrity, and availability.
 
