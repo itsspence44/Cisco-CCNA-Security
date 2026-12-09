@@ -10,8 +10,8 @@ This builds upon my previous milestones which includes my updated investigation 
 
 
 
-# Previous Milestones: 
---- 
+Previous Milestones: 
+
 
 # Milestone 1 
 
