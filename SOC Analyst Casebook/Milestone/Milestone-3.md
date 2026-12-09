@@ -11,8 +11,9 @@ This builds upon my previous milestones which includes my updated investigation 
 
 
 # Previous Milestones: 
+--- 
 
-**Milestone 1**
+# Milestone 1 
 
 **Scope:**
 
@@ -111,6 +112,8 @@ Every conclusion I make has evidence to support it. All timestamps include the c
 
 
 --- 
+# Milestone 2 
+
 
 
 
